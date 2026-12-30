@@ -1,0 +1,11 @@
+{
+  "name": "مساعد مطور المبيعات",
+  "short_name": "مطور المبيعات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111315",
+  "theme_color": "#111315"
+}
